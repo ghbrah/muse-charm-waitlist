@@ -1,0 +1,126 @@
+/* DIY Muse Charm waitlist — Gumroad-style (neo-brutalist)
+   Pink #FF90E8, yellow #F0F332, magenta #F84F98, black borders, hard shadows. */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background: #fff;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 900; letter-spacing: -0.01em; margin-bottom: 24px; }
+
+.lede { font-size: 1.2rem; max-width: 620px; }
+
+/* Buttons — Gumroad style: pink, black border, hard shadow, press effect */
+.btn {
+  display: inline-block;
+  background: #FF90E8;
+  color: #000;
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-decoration: none;
+  padding: 14px 28px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 #000;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  cursor: pointer;
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #000; }
+.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #000; }
+.btn-small { padding: 10px 18px; font-size: 0.95rem; }
+.btn-big { font-size: 1.2rem; padding: 16px 34px; margin-top: 28px; }
+
+/* Cards — white, black border, hard shadow */
+.card {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 12px;
+  box-shadow: 6px 6px 0 #000;
+  padding: 24px;
+}
+
+/* Top bar */
+.topbar { border-bottom: 2px solid #000; background: #fff; position: sticky; top: 0; z-index: 10; }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+.logo { font-weight: 900; font-size: 1.1rem; letter-spacing: 0.02em; }
+
+/* Hero */
+.hero { background: #FF90E8; border-bottom: 2px solid #000; padding: 72px 0 64px; }
+.badge {
+  display: inline-block;
+  background: #F0F332;
+  border: 2px solid #000;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+  box-shadow: 3px 3px 0 #000;
+}
+.hero h1 { max-width: 720px; }
+.hero .lede { margin-top: 18px; }
+
+/* Price comparison */
+.prices { display: flex; align-items: stretch; gap: 16px; margin-top: 44px; flex-wrap: wrap; }
+.price-card { flex: 1; min-width: 220px; text-align: center; }
+.price-card .price-label { display: block; font-weight: 800; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.04em; }
+.price-card .price-value { display: block; font-size: 3rem; font-weight: 900; line-height: 1.1; margin: 8px 0; }
+.price-card .price-sub { display: block; color: #444; }
+.price-real .price-value { text-decoration: line-through; text-decoration-thickness: 4px; }
+.price-mine { background: #F0F332; }
+.vs {
+  align-self: center;
+  background: #000;
+  color: #fff;
+  font-weight: 900;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+.price-note { margin-top: 24px; font-weight: 700; }
+
+/* Sections */
+.section { padding: 64px 0; }
+.section-yellow { background: #F0F332; border-top: 2px solid #000; border-bottom: 2px solid #000; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.get-card p { font-size: 1.1rem; font-weight: 700; margin-top: 12px; }
+.get-num { font-size: 2rem; font-weight: 900; color: #F84F98; }
+
+/* Steps */
+.steps { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.step p { font-size: 1.1rem; font-weight: 700; margin-top: 12px; }
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px; height: 44px;
+  background: #FF90E8;
+  border: 2px solid #000;
+  border-radius: 50%;
+  font-weight: 900;
+  font-size: 1.2rem;
+  box-shadow: 3px 3px 0 #000;
+}
+
+/* Form */
+.form-card { padding: 12px; max-width: 680px; margin: 28px auto 0; }
+.form-card iframe { display: block; width: 100%; border: 0; }
+
+/* Footer */
+footer { border-top: 2px solid #000; padding: 28px 0; background: #fff; }
+footer p { font-weight: 700; }
+
+@media (max-width: 600px) {
+  .hero { padding: 48px 0; }
+  .section { padding: 44px 0; }
+  .vs { margin: 0 auto; }
+  .form-card iframe { height: 620px; }
+}
